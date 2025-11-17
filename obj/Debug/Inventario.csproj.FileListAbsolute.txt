@@ -1,0 +1,12 @@
+D:\cole\Lab de programacion\visual\Inventario\bin\Debug\Inventario.exe.config
+D:\cole\Lab de programacion\visual\Inventario\bin\Debug\Inventario.exe
+D:\cole\Lab de programacion\visual\Inventario\bin\Debug\Inventario.pdb
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.csproj.AssemblyReference.cache
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.Form1.resources
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.Form2.resources
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.Properties.Resources.resources
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.csproj.GenerateResource.cache
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.csproj.CoreCompileInputs.cache
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.exe
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.pdb
+D:\cole\Lab de programacion\visual\Inventario\obj\Debug\Inventario.Form3.resources

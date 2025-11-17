@@ -1,0 +1,10 @@
+manzana;10;500
+manzana1;10;500
+manzana2;10;500
+manzana3;10;500
+manzana4;10;500
+manzana5;10;500
+manzana6;10;500
+manzana7;10;500
+manzana8;10;500
+
